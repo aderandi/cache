@@ -1,0 +1,43 @@
+
+name: Update VOD M3U
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-vod-m3u
+  cancel-in-progress: false
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Convert latest source playlist
+        env:
+          VOD_SOURCE_URL: ${{ secrets.VOD_SOURCE_URL }}
+        run: python update_vod.py
+
+      - name: Commit updated M3U
+        run: |
+          if git diff --quiet -- VOD_DIRECT.m3u; then
+            echo "No playlist changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add VOD_DIRECT.m3u
+          git commit -m "chore: update VOD playlist"
+          git push
