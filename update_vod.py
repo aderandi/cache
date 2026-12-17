@@ -33,22 +33,33 @@ def convert_playlist(source_text):
     output = []
     converted_video_urls = 0
     film_count = 0
+    skip_entry = False
 
     for raw_line in source_text.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = raw_line.strip()
 
-        # Replace encoded poster URL(s) inside EXTINF metadata.
+        # Lewati header/pemisah VOD yang tidak diperlukan
+        if "plama/========vod======" in line or line.startswith("#===="):
+            continue
+
+        # Lewati seluruh entri Donasi ++
         if line.startswith("#EXTINF:"):
+            skip_entry = "donasi ++" in line.lower()
+            if skip_entry:
+                continue
+
             def replace_url(match):
-                original = match.group(0)
-                direct, _ = decode_proxy_url(original)
+                direct, _ = decode_proxy_url(match.group(0))
                 return direct
+
             line = re.sub(r'https?://[^\s,"]+', replace_url, raw_line)
             output.append(line)
             film_count += 1
             continue
 
-        # Remove old VLC header directives; regenerated from decoded URL payload.
+        if skip_entry:
+            continue
+
         if line.startswith("#EXTVLCOPT:http-user-agent=") or line.startswith("#EXTVLCOPT:http-referrer="):
             continue
 
@@ -56,8 +67,10 @@ def convert_playlist(source_text):
             direct_url, headers = decode_proxy_url(line)
             if direct_url != line:
                 converted_video_urls += 1
+
             ua = headers.get("User-Agent") or headers.get("user-agent") or DEFAULT_USER_AGENT
             ref = headers.get("Referer") or headers.get("referer")
+
             output.append(f"#EXTVLCOPT:http-user-agent={ua}")
             if ref:
                 output.append(f"#EXTVLCOPT:http-referrer={ref}")
