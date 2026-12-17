@@ -1,0 +1,36 @@
+name: Update VOD M3U 2
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Convert second source
+        env:
+          VOD_SOURCE_URL_2: ${{ secrets.VOD_SOURCE_URL_2 }}
+        run: python update_vod_2.py
+
+      - name: Save M3U to GitHub
+        run: |
+          git add VOD_DIRECT_2.m3u
+          if git diff --cached --quiet -- VOD_DIRECT_2.m3u; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update second VOD playlist"
+          git push
