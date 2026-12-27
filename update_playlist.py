@@ -308,6 +308,21 @@ def convert_playlist(source_text: str) -> tuple[str, dict[str, int]]:
         removed_defira_logos += removed
         entry = [normalized_extinf] + entry[1:]
         normalized, decoded = convert_entry(entry)
+
+        # IMPORTANT: convert_entry decodes proxy URLs embedded inside EXTINF
+        # attributes (including tvg-logo). Run the Defira logo filter AGAIN
+        # after URL decoding, otherwise a proxy URL that resolves to
+        # defira.my.id slips through the first pass.
+        if normalized and normalized[0].lstrip().upper().startswith("#EXTINF:"):
+            normalized[0], removed_after_decode = normalize_extinf_channel_names(
+                normalized[0].strip()
+            )
+            removed_defira_logos += removed_after_decode
+            if has_defira_tvg_logo(normalized[0]):
+                raise ValueError(
+                    "tvg-logo Defira masih tersisa setelah URL proxy didekode."
+                )
+
         kept_entries.append(normalized)
         decoded_stream_urls += decoded
 
@@ -316,6 +331,11 @@ def convert_playlist(source_text: str) -> tuple[str, dict[str, int]]:
         output_lines.extend(entry)
 
     result = "\n".join(output_lines).strip() + "\n"
+    # Final safety net: never publish any tvg-logo attribute that still
+    # contains the Defira domain after proxy metadata has been decoded.
+    for output_line in result.splitlines():
+        if output_line.lstrip().upper().startswith("#EXTINF:") and has_defira_tvg_logo(output_line):
+            raise ValueError("Validasi akhir gagal: tvg-logo defira.my.id masih ada.")
     stats = {
         "source_entries": len(entries),
         "kept_entries": len(kept_entries),
