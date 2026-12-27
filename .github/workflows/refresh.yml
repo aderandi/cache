@@ -1,0 +1,47 @@
+name: Refresh Channels
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run every 5 minutes, offset away from the start of the hour.
+    - cron: "3-58/5 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-channels
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Show trigger type
+        run: echo "Trigger: ${{ github.event_name }}"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build M3U file
+        env:
+          SOURCE_URL: ${{ secrets.SOURCE_URL }}
+        run: python refresh.py
+
+      - name: Commit updated M3U file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add iniloh.m3u
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan pada iniloh.m3u."
+            exit 0
+          fi
+          git commit -m "Refresh M3U file"
+          git push
