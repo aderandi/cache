@@ -1,43 +1,150 @@
 #EXTM3U
-#EXTINF:-1 group-title="⚾ BASEBALL",[ 🟢 LIVE ] BRISBANE VS SYDNEY • AUSTRALIAN BASEBALL LEAGUE (11:30 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] FUTSAL FA CUP 26/27 • FUTSAL FA CUP 26/27 (12:20 WIB • 27/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311593.m3u8?sport=4&direct=1
+https://defira.my.id/firax/live/4543309.m3u8?sport=1&direct=1
+#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] ADELAIDE W VS CENTRAL COAST MARINERS WOMEN • WLEAGUE (12:50 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/4515512.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-logo="https://ketika-cinta-bertasbih.qiapanel.qzz.io/?key=akuSayangbangetsamakamu&p=eyJ1IjoiaHR0cHM6Ly9sb2dvczEudGNwd2UxMzhzdHlhLnJ1L2FlbG9nby9mb290YmFsbC90ZWFtLzZkMDU5NWJhYTIzZGM3YTg3NmMwYjYwZThlNGE5MDY0LnBuZyIsImgiOnt9fQ" group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] MEKELLE 70 ENDERTA VS HOMOSHA SHENGA • ETHIOPIAN HIGHER LEAGUE (13:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/4543298.m3u8?sport=1&direct=1
+#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] KASHIMA ANTLERS VS YOKOHAMA FC • PIALA KAISAR (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/4543118.m3u8?sport=1&direct=1
+#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] MELBOURNE CITY VS AUCKLAND FC • ALEAGUE AUSTRALIA (14:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/4445502.m3u8?sport=1&direct=1
 #EXTINF:-1 group-title="⛳ GOLF",[ 🟢 LIVE ] SF1 • CELCOMDIGI STL 2026 GP JOH (10:30 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/1981381.m3u8?sport=90&direct=1
 #EXTINF:-1 group-title="⛳ GOLF",[ 🟢 LIVE ] SF1 • CELCOMDIGI STL 2026 GP JOH (12:00 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/1981382.m3u8?sport=90&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] SHIGA VS HIROSHIMA • B.LEAGUE (12:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311213.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] DIAMOND DOLPHINS VS OSAKA • B.LEAGUE (12:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311215.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] ALTIRI CHIBA VS ALVARK TOKYO • B.LEAGUE (12:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311216.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] TOKUSHIMA GAMBAROUS ALT VS TRYHOOP OKAYAMA • B2 LEAGUE (12:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311217.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] AKITA NORTHERN HAPPINETS VS TOYAMA • B.LEAGUE (12:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311218.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] BRISBANE BULLETS VS CAIRNS • NBL AUSTRALIA (13:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311224.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] SEAHORSES MIKAWA VS HAMAMATSU HIGASHIMIKAWA • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311225.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] KYOTO VS RYUKYU • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311226.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] EARTH FRIENDS TOKYO Z VS TOKYO • B2 LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311227.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] AOMORI VS GIFU SWOOPS • B2 LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311228.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] BRAVE THUNDERS VS CHIBA • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311229.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] YOKOHAMA VS SENDAI • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311230.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-logo="https://ketika-cinta-bertasbih.qiapanel.qzz.io/?key=akuSayangbangetsamakamu&p=eyJ1IjoiaHR0cHM6Ly9sb2dvczEudGNwd2UxMzhzdHlhLnJ1L2FlbG9nby9iYXNrZXRiYWxsL3RlYW0vMjBhNTlmZWQ4Y2E3NjNhZDY0ZTdiMTdhNzk0NDBmM2IucG5nIiwiaCI6e319" group-title="🏀 BASKET",[ 🟢 LIVE ] UTSUNOMIYA BREX VS KOBE STOKES • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311231.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] SHINSHU BRAVE WARRIORS VS NAGASAKI VERKA • B.LEAGUE (13:05 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311232.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] KAOHSIUNG AQUAS VS FORMOSA DREAMERS • CHINA TAIPEI PROFESSIONAL BASKETBALL LEAGUE (13:30 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311233.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] KB STARS W VS SBIRDS W • WKBL WANITA (14:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311234.m3u8?sport=2&direct=1
 #EXTINF:-1 group-title="🏉 RUGBY",[ 🟢 LIVE ] HONDA HEAT VS CANON EAGLES • LEAGUE ONE (12:30 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/2311669.m3u8?sport=8&direct=1
 #EXTINF:-1 group-title="🏉 RUGBY",[ 🟢 LIVE ] MITSUBISHI DYNABOARS VS TOSHIBA BRAVE LUPUS • LEAGUE ONE (12:30 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/2311670.m3u8?sport=8&direct=1
 #EXTINF:-1 group-title="🏉 RUGBY",[ 🟢 LIVE ] SHIZUOKA BLUE REVS VS BLACK RAMS • LEAGUE ONE (12:30 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/2311671.m3u8?sport=8&direct=1
-#EXTINF:-1 group-title="🥊 KICKBOXING",[ 🟢 LIVE ] MUAY DEE WITEE THAI 2026 EP.48 • MUAY DEE WITEE THAI 2026 EP.48 (10:20 WIB • 27/12/2026)
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTINF:-1 group-title="🏐 VOLI",[ 🟢 LIVE ] M PRASERTNIKORNKUL VS IAM NAVY • VTL 2027 (11:50 WIB • 27/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2312455.m3u8?sport=14&direct=1
+https://defira.my.id/firax/live/2312452.m3u8?sport=13&direct=1
+#EXTINF:-1 group-title="🏐 VOLI",[ 🟢 LIVE ] THAI NGUYEN VS YOUTH BC INFORMATION BĐ19 • 2026 NATIONAL ALEAGUE VOLLEYBALL FINAL ROUND THIRD PLACE MATCH (13:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2313029.m3u8?sport=13&direct=1
+#EXTINF:-1 group-title="🏐 VOLI",[ 🟢 LIVE ] AI PEPPERS WOMEN VS HYUNDAI E&C HILLSTATE W • VOLLEYBALL LEAGUE WOMEN (14:00 WIB • 27/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
+https://defira.my.id/firax/live/2311529.m3u8?sport=13&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ ⏳ BELUM MULAI ] LG SAKERS VS GOYANG CARROT JUMPERS • KBL (14:30 WIB • 27/12/2026)
+https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+#EXTINF:-1 group-title="🏐 VOLI",[ ⏳ BELUM MULAI ] M PHITSANULOK VS MUEANG PHON • VTL 2027 (14:50 WIB • 27/12/2026)
+https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
