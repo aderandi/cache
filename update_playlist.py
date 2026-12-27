@@ -7,7 +7,9 @@ Required environment variable:
 The script decodes proxy URL query parameter `p` containing URL-safe Base64
 JSON: {"u": "https://origin/stream.m3u8", "h": {"User-Agent": "..."}}.
 Entries whose tvg-name or displayed channel title contains "donasi" are
-removed (case-insensitive). The output is written atomically to iniloh.m3u.
+removed (case-insensitive). In kept channel names, the phrase "Tivora TV"
+is removed case-insensitively and every ASCII hyphen-minus is removed.
+The output is written atomically to iniloh.m3u.
 """
 
 from __future__ import annotations
@@ -32,6 +34,11 @@ FETCH_USER_AGENT = (
 DONASI_WORD = "donasi"
 URL_PATTERN = re.compile(r'https?://[^\s,"\']+', re.IGNORECASE)
 TVG_NAME_PATTERN = re.compile(r'\btvg-name\s*=\s*"([^"]*)"', re.IGNORECASE)
+TVG_NAME_REPLACE_PATTERN = re.compile(r'(\btvg-name\s*=\s*")(.*?)(")', re.IGNORECASE)
+TIVORA_TV_PATTERN = re.compile(r'Tivora\s+TV', re.IGNORECASE)
+TVG_LOGO_ATTRIBUTE_PATTERN = re.compile(
+    r'(\s+)tvg-logo\s*=\s*"([^"]*)"', re.IGNORECASE
+)
 
 
 def decode_base64_text(value: str) -> str:
@@ -83,6 +90,44 @@ def channel_name_has_donasi(extinf_line: str) -> bool:
     tvg_name = tvg_match.group(1) if tvg_match else ""
     display_name = extinf_line.split(",", 1)[1] if "," in extinf_line else ""
     return DONASI_WORD in tvg_name.casefold() or DONASI_WORD in display_name.casefold()
+
+
+def clean_channel_name(value: str) -> str:
+    """Remove the source branding phrase and hyphen-minus from a channel name."""
+    value = TIVORA_TV_PATTERN.sub("", value)
+    value = value.replace("-", "")
+    value = re.sub(r"\s{2,}", " ", value)
+    return value.strip()
+
+
+def remove_defira_tvg_logo(extinf_line: str) -> str:
+    """Remove tvg-logo when its URL belongs to defira.my.id."""
+    def remove_if_defira(match: re.Match[str]) -> str:
+        # Some M3U feeds escape the colon/slashes inside quoted attributes.
+        logo_url = match.group(2).replace(r"\:", ":").replace(r"\/", "/").strip()
+        try:
+            hostname = (urlsplit(logo_url).hostname or "").lower()
+        except ValueError:
+            hostname = ""
+        if hostname == "defira.my.id" or hostname.endswith(".defira.my.id"):
+            return ""
+        return match.group(0)
+
+    return TVG_LOGO_ATTRIBUTE_PATTERN.sub(remove_if_defira, extinf_line)
+
+
+def normalize_extinf_channel_names(extinf_line: str) -> str:
+    """Remove selected logo metadata and clean channel names."""
+    cleaned = remove_defira_tvg_logo(extinf_line)
+    cleaned = TVG_NAME_REPLACE_PATTERN.sub(
+        lambda match: match.group(1) + clean_channel_name(match.group(2)) + match.group(3),
+        cleaned,
+        count=1,
+    )
+    if "," in cleaned:
+        metadata, display_name = cleaned.split(",", 1)
+        cleaned = metadata + "," + clean_channel_name(display_name)
+    return cleaned
 
 
 def split_entries(source_text: str) -> tuple[list[str], list[list[str]]]:
@@ -228,6 +273,9 @@ def convert_playlist(source_text: str) -> tuple[str, dict[str, int]]:
         if channel_name_has_donasi(extinf_line):
             skipped_donasi += 1
             continue
+        # Clean channel labels in both tvg-name and the visible name after
+        # the EXTINF comma. Do not alter URLs, logo URLs, or group-title.
+        entry = [normalize_extinf_channel_names(extinf_line)] + entry[1:]
         normalized, decoded = convert_entry(entry)
         kept_entries.append(normalized)
         decoded_stream_urls += decoded
@@ -294,7 +342,8 @@ def main() -> None:
         "Berhasil memperbarui playlist: "
         f"{stats['kept_entries']} channel disimpan, "
         f"{stats['skipped_donasi']} channel Donasi dilewati, "
-        f"{stats['decoded_stream_urls']} URL streaming didekode."
+        f"{stats['decoded_stream_urls']} URL streaming didekode. "
+        "Nama channel dibersihkan dari teks 'Tivora TV' dan karakter '-'; tvg-logo dari defira.my.id dihapus."
     )
 
 
