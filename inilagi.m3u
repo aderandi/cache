@@ -1,96 +1,61 @@
 #EXTM3U
-#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ 🟢 LIVE ] CENTRAL FC VS LA HORQUETTA • LIGA PRO (05:00 WIB • 28/12/2026)
+#EXTINF:-1 group-title="⚾ BASEBALL",[ 🟢 LIVE ] DAY 3 VS MEIJI JINGU STADIUM • KONAMI CUP (06:45 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/4542654.m3u8?sport=1&direct=1
-#EXTINF:-1 group-title="⛳ GOLF",[ 🟢 LIVE ] JUPITER LINKS GC VS LOS ANGELES GOLF CLUB • TGL GOLF (03:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2312444.m3u8?sport=4&direct=1
+#EXTINF:-1 group-title="⚾ BASEBALL",[ 🟢 LIVE ] DAY 3 VS GIANTS TOWN STADIUM • KONAMI CUP (06:45 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/1981376.m3u8?sport=90&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] CLEVELAND CAVALIERS VS WASHINGTON WIZARDS • NBA (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2312445.m3u8?sport=4&direct=1
+#EXTINF:-1 group-title="⚾ BASEBALL",[ 🟢 LIVE ] PERTH VS ADELAIDE • AUSTRALIAN BASEBALL LEAGUE (10:00 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311756.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] MIAMI HEAT VS CHARLOTTE HORNETS • NBA (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311814.m3u8?sport=4&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] DENVER NUGGETS VS INDIANA PACERS • NBA (08:00 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311757.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] NEW YORK KNICKS VS BROOKLYN NETS • NBA (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311767.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] OLIMPICO VS QUIMSA • ARGENTINIAN LIGA NACIONAL DE BOSQUETBOL (08:05 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311758.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] ORLANDO MAGIC VS MILWAUKEE BUCKS • NBA (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311768.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] GOLDEN STATE WARRIORS VS MINNESOTA TIMBERWOLVES • NBA (08:30 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311759.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] SACRAMENTO KINGS VS UTAH JAZZ • NBA (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311769.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] LOS ANGELES CLIPPERS VS PHILADELPHIA 76ERS • NBA (09:00 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311760.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] COLEGIO LOS LEONES VS VALDIVIA • LNB CHILI (06:30 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311770.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏀 BASKET",[ 🟢 LIVE ] LOS ANGELES LAKERS VS MEMPHIS GRIZZLIES • NBA (09:00 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2312008.m3u8?sport=2&direct=1
-#EXTINF:-1 group-title="🏈 NFL",[ 🟢 LIVE ] LAS VEGAS RAIDERS VS TENNESSEE TITANS • NFL (04:05 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311771.m3u8?sport=2&direct=1
+#EXTINF:-1 group-title="🏈 NFL",[ 🟢 LIVE ] DALLAS COWBOYS VS JACKSONVILLE JAGUARS • NFL (08:20 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2312086.m3u8?sport=9&direct=1
-#EXTINF:-1 group-title="🏈 NFL",[ 🟢 LIVE ] KANSAS CITY CHIEFS VS SAN FRANCISCO 49ERS • NFL (04:25 WIB • 28/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2312087.m3u8?sport=9&direct=1
-#EXTINF:-1 group-title="🏎️ MOTORSPORT",[ 🟢 LIVE ] SUPERMOTOCROSS PREVIEW SHOW • SUPERMOTOCROSS (05:00 WIB • 28/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2312438.m3u8?sport=7&direct=1
+https://defira.my.id/firax/live/2312088.m3u8?sport=9&direct=1
 #EXTINF:-1 group-title="🏏 KRIKET",[ 🟢 LIVE ] NEW ZEALAND VS AUSTRALIA • TEST CRICKET (06:30 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
 https://defira.my.id/firax/live/2312441.m3u8?sport=6&direct=1
-#EXTINF:-1 group-title="🏑 HOKI",[ 🟢 LIVE ] ST. LOUIS BLUES VS NEW YORK RANGERS • NATIONAL HOCKEY LEAGUE (05:00 WIB • 28/12/2026)
+#EXTINF:-1 group-title="🏑 HOKI",[ 🟢 LIVE ] ANAHEIM DUCKS VS COLORADO AVALANCHE • NATIONAL HOCKEY LEAGUE (08:00 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311872.m3u8?sport=11&direct=1
-#EXTINF:-1 group-title="🏑 HOKI",[ 🟢 LIVE ] COLUMBUS BLUE JACKETS VS EDMONTON OILERS • NATIONAL HOCKEY LEAGUE (06:00 WIB • 28/12/2026)
+https://defira.my.id/firax/live/2311900.m3u8?sport=11&direct=1
+#EXTINF:-1 group-title="🏑 HOKI",[ 🟢 LIVE ] JERMAN U20 VS FINLANDIA U17 • U20 WORLD CHAMPIONSHIP (08:30 WIB • 28/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311885.m3u8?sport=11&direct=1
-#EXTINF:-1 group-title="🏑 HOKI",[ 🟢 LIVE ] SWISS U17 VS NORWEGIA U20 • U20 WORLD CHAMPIONSHIP (06:00 WIB • 28/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTHTTP:{"Origin":"https://www.rbtv77.com"}
-https://defira.my.id/firax/live/2311887.m3u8?sport=11&direct=1
-#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ ⏳ BELUM MULAI ] MONTEGO BAY VS RACING UNITED • LIGA PRIMER (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ ⏳ BELUM MULAI ] NATIONAL DEFENSE FORCES VS POLICE • LIGA PRO (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="⚽ SEPAK BOLA",[ ⏳ BELUM MULAI ] CARNBEE/MT. PLEASANT VS FC PHOENIX 1976 • LIGA PRO (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="⚾ BASEBALL",[ ⏳ BELUM MULAI ] DAY 3 VS MEIJI JINGU STADIUM • KONAMI CUP (06:45 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="⚾ BASEBALL",[ ⏳ BELUM MULAI ] DAY 3 VS GIANTS TOWN STADIUM • KONAMI CUP (06:45 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="🏀 BASKET",[ ⏳ BELUM MULAI ] DETROIT PISTONS VS PORTLAND TRAIL BLAZERS • NBA (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="🏀 BASKET",[ ⏳ BELUM MULAI ] SAN ANTONIO SPURS VS ATLANTA HAWKS • NBA (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="🏑 HOKI",[ ⏳ BELUM MULAI ] MONTREAL CANADIENS VS DALLAS STARS • NATIONAL HOCKEY LEAGUE (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="🏑 HOKI",[ ⏳ BELUM MULAI ] NEW JERSEY DEVILS VS BOSTON BRUINS • NATIONAL HOCKEY LEAGUE (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-#EXTINF:-1 group-title="🏑 HOKI",[ ⏳ BELUM MULAI ] YORK VS OTTAWA SENATORS • NATIONAL HOCKEY LEAGUE (07:00 WIB • 28/12/2026)
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+https://defira.my.id/firax/live/2311902.m3u8?sport=11&direct=1
